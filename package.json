@@ -36,9 +36,9 @@
   },
   "dependencies": {
     "@types/extend": "^3.0.4",
-    "@types/node": "^24.0.0",
+    "@types/node": "^26.0.0",
     "extend": "^3.0.2",
-    "ibm-cloud-sdk-core": "^5.9.4"
+    "ibm-cloud-sdk-core": "^5.9.5"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
@@ -50,22 +50,22 @@
     "@semantic-release/github": "^12.0.11",
     "@semantic-release/npm": "^13.2.0",
     "@semantic-release/release-notes-generator": "^14.1.1",
-    "@typescript-eslint/eslint-plugin": "^8.72.2",
-    "@typescript-eslint/parser": "^8.72.2",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
     "ansi-regex": "^6.6.0",
     "axios": "^1.21.1",
     "dotenv": "^18.0.10",
     "eslint": "^10.15.0",
     "eslint-config-google": "^0.14.0",
-    "eslint-config-prettier": "^10.0.0",
-    "eslint-plugin-n": "^18.0.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-n": "^18.6.0",
     "eslint-plugin-prettier": "^5.5.7",
-    "globals": "^17.0.0",
+    "globals": "^17.15.0",
     "highlight.js": "^11.12.0",
     "installed-check": "^11.0.0",
     "jest": "^30.5.2",
     "nock": "^14.0.17",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.2",
     "semantic-release": "^25.0.9",
     "set-value": "^4.1.0",
     "tsc-publish": "^0.5.2",
@@ -78,8 +78,10 @@
     "@ibm-cloud/sdk-test-utilities": {
       "expect": "^30.5.2"
     },
+    "cross-spawn": "^7.1.2",
     "glob": "^14.0.6",
-    "minimatch": "^11.0.8"
+    "minimatch": "^11.0.10",
+    "tar": "^8.1.2"
   },
   "jest": {
     "collectCoverage": true,
