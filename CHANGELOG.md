@@ -1,3 +1,16 @@
+# [0.44.0](https://github.com/IBM/networking-node-sdk/compare/v0.43.0...v0.44.0) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update dependency node to v26 - [#372](https://github.com/IBM/networking-node-sdk/issues/372)⁠ ([32ec8a0](https://github.com/IBM/networking-node-sdk/commit/32ec8a01048263cb4b4257cb979ca0a55dadce80))
+* **deps:** upgrade upstream dev deps ([6778bd2](https://github.com/IBM/networking-node-sdk/commit/6778bd2d12c04eafe478646d9bab7ea4a91d8d5a))
+
+
+### Features
+
+* **dnssvcsv1:** add clear custom resolver cache feature ([b7ab239](https://github.com/IBM/networking-node-sdk/commit/b7ab239d4cd36b3aa046aced0165c923393afa90))
+
 # [0.43.0](https://github.com/IBM/networking-node-sdk/compare/v0.42.3...v0.43.0) (2026-10-27)
 
 
